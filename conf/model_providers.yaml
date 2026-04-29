@@ -1,0 +1,17 @@
+chat:
+  kilo_code_gateway:
+    name: Kilo Code Gateway
+    litellm_provider: openai
+    models_list:
+      endpoint_url: "/models"
+      default_base: "https://api.kilo.ai/api/gateway"
+      format: "openai"
+    kwargs:
+      api_base: "https://api.kilo.ai/api/gateway"
+
+embedding:
+  kilo_code_gateway:
+    name: Kilo Code Gateway
+    litellm_provider: openai
+    kwargs:
+      api_base: "https://api.kilo.ai/api/gateway"

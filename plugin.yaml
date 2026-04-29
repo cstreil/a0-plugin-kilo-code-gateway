@@ -1,0 +1,8 @@
+name: kilo_code_gateway
+title: Kilo Code Gateway
+description: Adds Kilo Code Gateway as an OpenAI-compatible LLM provider for Agent
+  Zero.
+version: 1.0.0
+settings_sections: []
+per_project_config: false
+per_agent_config: false
